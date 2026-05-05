@@ -1,0 +1,128 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.botao {
+    width: 50px;  /* Largura do botão */
+    height: 50px; /* Altura do botão */
+    padding: 5px;   /* Remove espaço extra */
+    border: none; /* Opcional: tira borda feia */
+    align-items: center;
+    border-radius: 50px;
+    margin-left: 8px;
+    float: right;
+    display: flex;
+    justify-content: center;
+    transition: 0.4s;
+    color: #f5f0f0;
+
+
+}
+.botao:hover{
+    background-color: rgb(199, 202, 202);
+    cursor: pointer;
+    transform: scale(1.2);
+
+}
+
+.botao img {
+    width: 24px; /* Tamanho da imagem dentro do botão */
+    height: auto;
+}
+
+.caixa-maior{
+    align-content: center;
+    padding: 20px;
+    width: 450px;
+    border-radius: 20px;
+    background-color: black;
+}
+body{
+    background-image: url("https://loremflickr.com/1920/1080/nature,/all");
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    margin: none;
+    background-blend-mode: overlay;
+
+}
+.input-cidade{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    padding: 5%;
+    background-color: #080608;
+    color: #fff;
+    font-size: 20px;
+    width: calc(100%-100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.cidade{
+    font-size: 28px;
+    color: #fff;
+
+
+}
+.tempo{
+    font-size: 30px;
+    color: #fff;
+    margin-top: 10px;
+
+}
+.icone{
+   margin-top: 20px; 
+
+}
+.botao-IA{
+    border-radius: 10px;
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 16px;
+    color: #f5f0f0;
+    background-color: rgb(14, 121, 252);
+    
+
+}
+.botao-IA :active { 
+
+    color: aquamarine;
+    cursor: pointer;
+    transform: scale(0,5);
+    opacity: 0,8;
+}
+
+
+
+   
+.resposta-IA{
+    color: #f5f0f0;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1,5;
+
+
+
+
+}
+.caixa-media{
+    margin-top: 30px;
+}
+.umidade{
+    color: #fff;
+
+
+}
+    
